@@ -1,4 +1,6 @@
-![Turkmen Banner](image.png)
+<p align="center">
+  <img src="image.png" alt="Turkmen Banner" width="100%" />
+</p>
 # Turkmen-MultiScript-Archive
 Open-Source Digital Archive and AI Framework for Turkmen Literary Heritage (Magtymguly Pyragy)
 **پلتفرم متن‌باز برای صیانت و پردازش هوشمند میراث مکتوب و شفاهی ترکمن (به‌ویژه آثار مخدوم‌قلی فراغی)**
